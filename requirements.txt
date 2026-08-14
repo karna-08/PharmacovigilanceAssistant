@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+scikit-learn
+torch
+spacy
+transformers
+sentence-transformers
+langchain
+langgraph
+faiss-cpu
+openai
